@@ -128,6 +128,16 @@ You are develop custom feature for LMSACE Connect. Please create pull request an
 ![Connection Setup](https://www.lmsace.com/docs/lmsace-connect/images/general-setup.png)
 
 
+## Steps to Setup Single Sign ON
+
+> Please install the Moodle sofware auth plugin and enable the auth plugin.<br> Get the source from github repo. [https://github.com/lmsace/lmsace-connect-moodleauth](https://github.com/lmsace/lmsace-connect-moodleauth)
+
+After the installation of the LMSACE Connect SSO plugin, it needs to be enabled in the Moodle LMS. Here's how you can enable SSO using the LMSACE Connect SSO authentication plugin:
+
+1. Go to '*Site Administration*' -> '*Plugins*' -> '*Authentication*' -> '*Manage authentication*'.
+2. In the "*Available authentication plugins*" table, find the plugin "**LMSACE Connect SSO**" and click the Eye icon to enable SSO.
+
+
 ## Import courses as products.
 
 
@@ -173,32 +183,22 @@ LMSACE Connect offers several options for importing courses. These options provi
 * By choosing this option, you can import selected courses while also including a detailed summary of the course. This can provide users with a quick overview of the course content and help them make informed decisions.
 
 
+## Additional options to enhance SSO
 
-## Setup Single Sign ON Configuration
-
-> Please install the Moodle sofware auth plugin and enable the auth plugin.<br> Get the source from github repo. [https://github.com/lmsace/lmsace-connect-moodleauth](https://github.com/lmsace/lmsace-connect-moodleauth)
-
-After the installation of the LMSACE Connect SSO plugin, it needs to be enabled in the Moodle LMS. Here's how you can enable SSO using the LMSACE Connect SSO authentication plugin:
-
-1. Go to '*Site Administration*' -> '*Plugins*' -> '*Authentication*' -> '*Manage authentication*'.
-2. In the "*Available authentication plugins*" table, find the plugin "**LMSACE Connect SSO**" and click the Eye icon to enable SSO.
-
-
-### Additional options to enhance SSO
-
-**SSO Activation Method** 
+#### SSO Activation Method
  
 LMSACE Connect provides two options for the SSO Activation Method, allowing you to define when the Single Sign-On (SSO) functionality is triggered.
  * **Login on WP**: With this option, SSO will be activated when a user logs into WordPress. Once authenticated, the user can seamlessly access other connected systems or applications without the need for additional logins.
  * **Access the Course**: Selecting this option triggers SSO when a user accesses a specific course from the "My Courses" page in WooCommerce MyAccount section.
 
-**Redirectless SSO**
+#### Redirectless SSO
   * The Redirectless Single Sign-On (SSO) feature creates a seamless background session in Moodle LMS when a user logs into WordPress. This allows users to access Moodle resources without being redirected to another login page. Please note that **Redirectless SSO only works when the "SSO Activation Method"** setting is set to "Login on WP."
 
-**Create users in Moodle on new registration**
+#### Create users in Moodle on new registration**
   * The "Create users in Moodle on new registration" setting in LMSACE Connect determines when users are added to Moodle LMS. If enabled, users will be created in Moodle right after they register on the WooCommerce. However, if this setting is disabled, user creation in Moodle will occur when they try to log in or access Moodle through WooCommerce.
 
-**Authentication Type**
+#### Authentication Type
+
   LMSACE Connect provides two options for how users authenticate and log in to the system: Manual and LMSACE Connect.
    1. **Manual Authentication**:
 
