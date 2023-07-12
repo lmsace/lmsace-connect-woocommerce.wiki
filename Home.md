@@ -164,23 +164,23 @@ LMSACE Connect offers several options for importing courses. These options provi
 
 1. **Import Selected Courses as WooCommerce Product**:
 
-* This option allows you to import selected courses and create WooCommerce products for them. This can be useful if you want to sell your courses as products on your WooCommerce store.
+     - This option allows you to import selected courses and create WooCommerce products for them. This can be useful if you want to sell your courses as products on your WooCommerce store.
 
 2. **Import Selected Courses as Product and Save as Draft**:
 
-* With this option, you can import selected courses as products in LMSACE Connect, but they will be saved as drafts initially. This gives you the opportunity to review and make any necessary adjustments before publishing them.
+     - With this option, you can import selected courses as products in LMSACE Connect, but they will be saved as drafts initially. This gives you the opportunity to review and make any necessary adjustments before publishing them.
 
 3. **Update Existing Linked Product Data with Current Course Content**:
 
-* If you have already imported courses as products in LMSACE Connect, this option enables you to update the existing product data with the latest course content. It helps you keep the product information synchronized with any changes made to the course content.
+     - If you have already imported courses as products in LMSACE Connect, this option enables you to update the existing product data with the latest course content. It helps you keep the product information synchronized with any changes made to the course content.
 
 4. **Import Selected Courses with Their Category**:
 
-* This option allows you to import selected courses along with their respective categories. It ensures that the course categorization is maintained during the import process.
+     - This option allows you to import selected courses along with their respective categories. It ensures that the course categorization is maintained during the import process.
 
 5. **Import Selected Courses with Their Details Summary**:
 
-* By choosing this option, you can import selected courses while also including a detailed summary of the course. This can provide users with a quick overview of the course content and help them make informed decisions.
+     - By choosing this option, you can import selected courses while also including a detailed summary of the course. This can provide users with a quick overview of the course content and help them make informed decisions.
 
 
 ## Additional options to enhance SSO
