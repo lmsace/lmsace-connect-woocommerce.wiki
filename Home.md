@@ -128,7 +128,7 @@ You are develop custom feature for LMSACE Connect. Please create pull request an
 ![Connection Setup](https://www.lmsace.com/docs/lmsace-connect/images/general-setup.png)
 
 
-## Steps to Setup Single Sign ON
+## Steps to setup Single Sign ON
 
 > Please install the Moodle sofware auth plugin and enable the auth plugin.<br> Get the source from github repo. [https://github.com/lmsace/lmsace-connect-moodleauth](https://github.com/lmsace/lmsace-connect-moodleauth)
 
