@@ -9,14 +9,6 @@ It gives the course creatores as options to import courses from the Moodle LMS a
 Once the course products are purchased by customer, Plugin will create those users on Moodle LMS and enrol them into the linked course.
 
 
-### Version
-
-Plugin version: 1.0
-
-Released on: 28 March 2022
-
-Authors: https://lmsace.com, LMSACE Dev Team
-
 ### Plugin Repository
 
 #### Wordpress Side Plugin.
@@ -38,22 +30,6 @@ Component: WooCommerce
 Version: 3+
 
 Plugin URI: https://woocommerce.com/
-
-
-## Documenation
-
-The official documentation for LMSACE Connect can be found at [README.MD](https://github.com/lmsace/lmsace-connect-woocommerce/blob/main/README.md).
-
-
-## Bugs and Problems Report.
-
-This plugin is carefully developed and highly tested with multiple version of Moodle LMS, WordPress, and WooCommerce. If you found any issues with LMSACE Connect or you have any problems or difficulty with its workflow please feel free to report on Github: https://github.com/lmsace/lmsace-connect-woocommerce/issues. We will do our best to solve the problems.
-
-
-## Feature Proposals.
-
-You are develop custom feature for LMSACE Connect. Please create pull request and create issue on Github: https://github.com/lmsace/lmsace-connect-woocommerce/issues.
-
 
 ## Features.
 
