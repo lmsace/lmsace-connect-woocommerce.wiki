@@ -11,16 +11,14 @@ Once the course products are purchased by customer, Plugin will create those use
 
 ### Plugin Repository
 
-#### Wordpress Side Plugin.
-[https://github.com/lmsace/lmsace-connect](https://github.com/lmsace/lmsace-connect-woocommerce)
+#### Wordpress Side Plugin 
+1. Helps to sell courses - [https://github.com/lmsace/lmsace-connect](https://github.com/lmsace/lmsace-connect-woocommerce)
 
 #### Moodle Side Plugin.
-Helps to genearate the token easier.
-[https://github.com/lmsace/lmsace-connect-moodle](https://github.com/lmsace/lmsace-connect-moodle)
+2. Helps to genearate the token easier - [https://github.com/lmsace/lmsace-connect-moodle](https://github.com/lmsace/lmsace-connect-moodle)
 
 #### Moodle Side Auth plugin.
-Helps to perform the SSO between Moodle and WooCommerce.
-[https://github.com/lmsace/lmsace-connect-auth](https://github.com/lmsace/lmsace-connect-auth)
+3. Helps to perform the SSO between Moodle and WooCommerce - [https://github.com/lmsace/lmsace-connect-auth](https://github.com/lmsace/lmsace-connect-auth)
 
 
 ## Dependencies
